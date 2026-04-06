@@ -1,0 +1,23 @@
+# Secrets — never push these
+.env
+*.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+env/
+.venv/
+
+# Temp audio files Whisper creates
+*.wav
+*.mp3
+*.m4a
+tmp_*
+
+# OS files
+.DS_Store
+Thumbs.db
